@@ -11,4 +11,6 @@
 |  422   |  Unprocessable entity   |  Data (request body) is not valid          |
 |  500   |  Internal server error  |  API server error                          |
 
-[More info](https://restfulapi.net/http-status-codes/)
+
+### Ссылки
+* [HTTP Status Codes](https://restfulapi.net/http-status-codes/)
