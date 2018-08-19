@@ -8,7 +8,7 @@
 4. Для аутентификации пользователя использовать только `email` адрес.
 
 ### Реализация
-* API реализует [OAuth2](https://tools.ietf.org/html/rfc6749) сервер.
+* [OAuth2](https://tools.ietf.org/html/rfc6749) сервер.
 * Аутентифицированному пользователю выдается [Bearer token](https://tools.ietf.org/html/rfc6750).
 * [Passwordless](https://auth0.com/blog/is-passwordless-authentication-more-secure-than-passwords/) аутентификация.
 
