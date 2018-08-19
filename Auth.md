@@ -12,6 +12,6 @@
 ### Список доступных маршрутов
 |  Метод  |      Адрес      |  Требует авторизации  |  Параметры    |  Код ответа      |
 |:--------|:----------------|:---------------------:|:--------------|:-----------------|
-|  POST   |  /api/register  |  No                   |  email        |  202 (ACCEPTED)  |
-|  POST   |  /api/login     |  No                   |  email, code  |  201 (CREATED)   |
-|  POST   |  /api/logout    |  Yes                  |               |  200 (OK)        |
+|  POST   |  /api/register  |  No                   |  email        |  202 (Accepted)  |
+|  POST   |  /api/login     |  No                   |  email, code  |  201 (Created)   |
+|  POST   |  /api/logout    |  Yes                  |               |  200 (Ok)        |
