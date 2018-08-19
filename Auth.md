@@ -1,3 +1,6 @@
+### Превью
+Данный раздел предназначен описанию системы авторизации
+
 ### Процесс авторизации пользователя
 1. Пользователь вводит адрес электронной почты `(email)` в предложенное поле ввода.
 2. Клиент (мобильное или SPA приложение) отправляет `POST` запрос на адрес `/api/register`. В теле запроса необходимо передать параметр `email` с введенным адресом электронной почты. Если этого параметра нет или значение некорректно, `API` вернет `422 код` и причину ошибки в теле ответа.
@@ -26,3 +29,4 @@
 2. [Bearer token](https://tools.ietf.org/html/rfc6750)
 3. [OAuth2](https://tools.ietf.org/html/rfc6749)
 4. [Heroku server](http://smart-as-api.herokuapp.com/)
+5. [Passwordless authentication](https://auth0.com/blog/is-passwordless-authentication-more-secure-than-passwords/)
